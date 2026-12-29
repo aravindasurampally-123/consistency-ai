@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" />
+      <stop offset="1" stop-color="#4FB3F0" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#brandGrad)" />
+  <!-- Geometric consistency bars rising upward inside a subtle graduation/peak silhouette -->
+  <path d="M32 14L50 23.5L32 33L14 23.5L32 14Z" fill="white" fill-opacity="0.96" />
+  <path d="M20 29.5V39C20 43.2 25.4 47 32 47C38.6 47 44 43.2 44 39V29.5L32 35.8L20 29.5Z" fill="white" fill-opacity="0.88" />
+  <circle cx="48" cy="24.5" r="2.2" fill="#EAF2FF" />
+  <path d="M48 26.5V39" stroke="white" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="48" cy="40.5" r="2.4" fill="#4FB3F0" stroke="white" stroke-width="1.5" />
+</svg>

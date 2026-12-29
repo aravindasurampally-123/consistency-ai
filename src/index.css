@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #2563EB;
+  --color-brand-dark: #1D4ED8;
+  --color-sky-accent: #4FB3F0;
+  --color-ink: #0B1220;
+  --color-ink-soft: #1E293B;
+  --color-ink-muted: #475569;
+  --color-surface: #F2F5FD;
+  --color-surface-strong: #E6EEFC;
+  --color-white: #FFFFFF;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --shadow-soft: 0 10px 30px -12px rgba(11, 18, 32, 0.08), 0 2px 6px -2px rgba(11, 18, 32, 0.04);
+  --shadow-brand: 0 14px 36px -12px rgba(37, 99, 235, 0.28), 0 4px 10px -4px rgba(37, 99, 235, 0.14);
+  --shadow-card: 0 1px 2px rgba(11, 18, 32, 0.04), 0 12px 32px -16px rgba(37, 99, 235, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+/* Brand gradient utilities */
+.text-gradient-brand {
+  background: linear-gradient(135deg, #2563EB 0%, #4FB3F0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gradient-brand {
+  background: linear-gradient(135deg, #2563EB 0%, #3B82F6 52%, #4FB3F0 100%);
+}
+
+.bg-gradient-brand-deep {
+  background: linear-gradient(135deg, #1E40AF 0%, #2563EB 52%, #3AA0E8 100%);
+}
+
+/* Subtle architectural grid backdrop */
+.bg-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
